@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jia Zhuang is an undergraduate researcher at HIT Shenzhen working on efficient LLM/VLM quantization, low-bit MoE models, and deployable agent systems."
+    />
+    <title>Jia Zhuang | Efficient LLM/VLM Systems</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Jia Zhuang home">
+        <span class="brand-mark">JZ</span>
+        <span>Jia Zhuang</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#profile">Profile</a>
+      </nav>
+      <a class="header-link" href="mailto:zhuangjia@stu.hit.edu.cn">Contact</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Undergraduate Researcher · HIT Shenzhen · iLearn Lab</p>
+          <h1>Building efficient LLM/VLM systems that can actually run.</h1>
+          <p class="hero-lead">
+            I work on post-training quantization, layer-wise model composition, low-bit MoE
+            quantization, and deployable agents. My recent projects reuse existing quantized
+            checkpoints and Hugging Face model assets as building blocks for task-specific,
+            resource-aware models.
+          </p>
+          <div class="hero-actions" aria-label="Quick links">
+            <a class="button primary" href="https://github.com/Hittopu">GitHub</a>
+            <a class="button" href="./assets/Jia_Zhuang_CV.pdf">CV</a>
+            <a class="button" href="mailto:zhuangjia@stu.hit.edu.cn">Email</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Research snapshot">
+          <img class="avatar" src="./assets/avatar.jpg" alt="Jia Zhuang GitHub avatar" />
+          <div>
+            <h2>Jia Zhuang</h2>
+            <p>B.Eng. Candidate, Computer Science and Technology</p>
+          </div>
+          <dl class="stats-grid">
+            <div>
+              <dt>GPA</dt>
+              <dd>89.5/100</dd>
+            </div>
+            <div>
+              <dt>Graduation</dt>
+              <dd>Jun 2027</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Quantization</dd>
+            </div>
+            <div>
+              <dt>Lab</dt>
+              <dd>iLearn</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section research-section" id="research">
+        <div class="section-heading">
+          <p class="eyebrow">Research</p>
+          <h2>Efficient model composition, low-bit MoE, and agent memory.</h2>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card featured">
+            <div class="card-meta">TPAMI under review · Co-first author</div>
+            <h3>Benchmarking Post-Training Quantization in LLMs/VLMs with Layer-wise NAS Composition</h3>
+            <p>
+              Benchmarked PTQ methods across LLM/VLM families and extended the study to
+              ParoQuant, SlimLLM, GPTAQ, and LRQ+. The follow-up QuantNAS direction composes
+              reusable quantized layer banks into task-specific low-bit LLM/VLM configurations.
+            </p>
+            <div class="tag-row">
+              <span>PTQ</span>
+              <span>VLM</span>
+              <span>NAS</span>
+              <span>Hugging Face reuse</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="card-meta">Manuscript in preparation · Sole first author</div>
+            <h3>Composing Dense PTQ Methods for Low-Bit MoE LLMs</h3>
+            <p>
+              Studies how dense-model quantizers and mixed bit-widths can be composed across
+              MoE experts and layers, while router calibration with LoRA and NAS corrects
+              quantization-induced expert degradation.
+            </p>
+          </article>
+
+          <article class="research-card">
+            <div class="card-meta">Ongoing</div>
+            <h3>Memory Mechanisms for Efficient LLM Agents</h3>
+            <p>
+              Exploring how retrieval, long-term memory, and task-specific compression can make
+              agents more reliable under limited context, inference cost, and deployment budgets.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Open Source</p>
+            <h2>Repositories shaped around research velocity and practical deployment.</h2>
+          </div>
+          <a class="section-link" href="https://github.com/Hittopu?tab=repositories">All repositories</a>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-primary">
+            <div class="project-topline">
+              <span class="repo-type">Research code bank</span>
+              <span class="language python">Python / CUDA</span>
+            </div>
+            <h3>PTQ-QUANT-BANK</h3>
+            <p>
+              A curated PTQ code bank for Qwen, Mixtral/MoE, VILA, LLaVA, and LLaMA-family
+              models, preserving method-specific workflows for reproducible quantization experiments.
+            </p>
+            <ul class="project-points">
+              <li>Organizes LRQ+, SlimLLM, ParoQuant, GPTAQ, QuIP, and OmniQuant workflows.</li>
+              <li>Serves as the layer/checkpoint source behind task-aware QuantNAS composition.</li>
+            </ul>
+            <a href="https://github.com/Hittopu/PTQ-QUANT-BANK">View repository</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="repo-type">Edge AI</span>
+              <span class="language c">C / Python</span>
+            </div>
+            <h3>Lingnan Lion Edge AI</h3>
+            <p>
+              A desktop-scale embodied AI project combining MSPM0G3507 real-time control,
+              open hardware, and a local 4-bit GPTQ Qwen2-0.5B response bridge.
+            </p>
+            <a href="https://github.com/Hittopu/Lingnan_Lion_Edge_AI">View repository</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="repo-type">Research workflow</span>
+              <span class="language python">Python</span>
+            </div>
+            <h3>learn-sth-omni</h3>
+            <p>
+              A Codex skill that turns a new research topic into a curated paper map,
+              open-access PDFs, and structured reading notes for fast field onboarding.
+            </p>
+            <a href="https://github.com/Hittopu/learn-sth-omni">View repository</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="repo-type">Productivity tool</span>
+              <span class="language csharp">C# / Swift</span>
+            </div>
+            <h3>okfa-one-keyboard-for-all</h3>
+            <p>
+              A cross-device keyboard handoff tool using an application-layer BLE GATT protocol
+              to support Windows-to-Windows and macOS-to-Windows workflows.
+            </p>
+            <a href="https://github.com/Hittopu/okfa-one-keyboard-for-all">View repository</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section profile-section" id="profile">
+        <div class="profile-panel">
+          <div>
+            <p class="eyebrow">Profile</p>
+            <h2>Research-first, but comfortable with systems and demos.</h2>
+          </div>
+          <div class="profile-list">
+            <p>
+              <strong>Education.</strong> B.Eng. candidate at Harbin Institute of Technology,
+              Shenzhen, expected to graduate in June 2027.
+            </p>
+            <p>
+              <strong>Research training.</strong> Research intern at iLearn Lab, advised by
+              Prof. Miao Zhang, working on efficient LLM/VLM quantization and deployable agents.
+            </p>
+            <p>
+              <strong>Tools.</strong> Python, PyTorch, Hugging Face Transformers, LoRA, NAS,
+              Linux, Git, JavaScript/Node.js, C#, Swift, and embedded C.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Jia Zhuang · Shenzhen, China</span>
+      <a href="mailto:zhuangjia@stu.hit.edu.cn">zhuangjia@stu.hit.edu.cn</a>
+      <a href="https://github.com/Hittopu">github.com/Hittopu</a>
+    </footer>
+  </body>
+</html>
